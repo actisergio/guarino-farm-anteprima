@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Giovanni Guarino Farm — Crema di nocciole, miele, vini e Annurca</title>
+<meta name="description" content="Giovanni Guarino Farm: crema di nocciole al 45%, liquore alla nocciola, mieli, confetture di mela Annurca e vini della Campania.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=202612031214">
+</head>
+<body data-page="home">
+
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-in">
+    <img src="assets/logo.png" alt="">
+    <div class="lb"><i id="lbar"></i></div>
+    <small>Giovanni Guarino Farm</small>
+    <p class="l-audio">Per una migliore esperienza, attiva l’audio</p>
+  </div>
+</div>
+
+<!--@HEADER-->
+<header class="site-header" id="hdr">
+  <a class="brand" href="index.html" aria-label="Giovanni Guarino Farm, home">
+    <img src="assets/logo.png" alt="">
+    <span>Giovanni Guarino Farm</span>
+  </a>
+  <div class="hdr-r">
+    <button class="snd" id="snd" type="button" aria-pressed="false" aria-label="Attiva il suono" title="Attiva il suono"><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span></button>
+    <button class="burger" id="burger" type="button" aria-label="Apri il menu" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
+  </div>
+</header>
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu-in" aria-label="Menu principale">
+    <span class="eyebrow">Menu</span>
+    <a class="pg" href="index.html" data-page="home"><span class="n">01</span>Home</a>
+    <a class="pg" href="prodotti.html" data-page="prodotti"><span class="n">02</span>Prodotti</a>
+    <a class="pg" href="chi-siamo.html" data-page="chi-siamo"><span class="n">03</span>Chi <em>siamo</em></a>
+    <a class="pg" href="contatti.html" data-page="contatti"><span class="n">04</span>Contattaci</a>
+    <div class="menu-foot">
+      <a data-contact="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+      <a data-contact="email" href="#">Email</a>
+      <a data-contact="instagram" href="#" target="_blank" rel="noopener">Instagram</a>
+      <a data-contact="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+    </div>
+  </nav>
+  <div class="menu-art" aria-hidden="true"><img src="assets/pagine/terra.jpg" alt="" loading="lazy" decoding="async"><span>Campania · Italia</span></div>
+</div>
+<!--/@HEADER-->
+
+<main id="top">
+  <section id="film" aria-label="Giovanni Guarino Farm">
+    <div class="stage" id="stage">
+      <canvas id="bg" width="64" height="36"></canvas>
+      <canvas id="cv"></canvas>
+      <canvas id="motes"></canvas>
+      <div class="grain" id="grain"></div>
+      <div class="vignette" id="vig"></div>
+      <div class="film-fade" id="fade"></div>
+      <div class="shade shade-l" id="shL"></div>
+      <div class="shade shade-r" id="shR"></div>
+      <div class="shade shade-b" id="shB"></div>
+
+      <div class="beat hero" data-in="-0.8" data-peak="0" data-out="0.4">
+        <h1><span class="w"><span>L’arte</span></span> <span class="w"><span>della</span></span> <span class="w"><span><em>natura</em>.</span></span></h1>
+        <a class="btn" href="prodotti.html">Scopri i prodotti</a>
+      </div>
+
+      <div class="beat b-left" data-in="0.45" data-peak="0.65" data-out="1.1">
+        <h2>Colta <em>matura</em>.</h2>
+        <p>La nocciola si raccoglie quando è pronta. Non un giorno prima.</p>
+      </div>
+
+      <div class="beat b-right" data-in="1.2" data-peak="1.45" data-out="2">
+        <h2>45% di <em>nocciole</em>.</h2>
+        <p>Una crema densa e vellutata, dal gusto intenso e autentico.</p>
+      </div>
+
+      <div class="beat b-left" data-in="2.25" data-peak="2.6" data-out="3.35">
+        <h2>La crema <em>Guarino</em>.</h2>
+        <p>Sul pane, nei dolci, o direttamente dal cucchiaio.</p>
+      </div>
+
+      <div class="beat b-right" data-in="3.6" data-peak="3.95" data-out="4.7">
+        <h2>Chi coltiva, <em>firma</em>.</h2>
+        <p>Il nome in etichetta è quello di chi coltiva: Giovanni Guarino.</p>
+      </div>
+
+      <div class="beat b-left" data-in="5.35" data-peak="5.7" data-out="6.5">
+        <h2>Una terra, <em>un sole</em>.</h2>
+        <p>Noccioleti e melai di Annurca. Le mele si raccolgono a mano, sotto le reti, come vuole la tradizione campana.</p>
+      </div>
+
+      <div class="beat b-low" data-in="7.3" data-peak="7.6" data-out="16">
+        <h2>La terra <em>in dispensa</em>.</h2>
+        <p>Crema di nocciole, mieli, vini e Annurca: tutto quello che coltiviamo.</p>
+        <a class="btn" href="prodotti.html">Scopri i prodotti</a>
+      </div>
+
+      <div class="scroll-hint" id="hint" aria-hidden="true"><i class="pill"><b></b></i><i class="chev"></i></div>
+      <div class="chapters" id="chap" aria-hidden="true">
+        <span class="num" id="chn">01</span>
+        <span class="bar"><i id="chb"></i></span>
+        <span class="lbl" id="chl">Il ramo</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="landing" aria-hidden="true"></div>
+
+<!--@BUNDLE-->
+  <section class="bundles" id="bundle" aria-label="Bundle e regali">
+    <div class="wrap">
+      <div class="bundles-head rise">
+        <span class="eyebrow">Bundle e regali</span>
+        <h2>Scegli la tua <em>box</em>.</h2>
+        <p>Tre modi per portare a casa la nostra dispensa: il regalo di Natale, una box composta da te o tutti i nostri prodotti insieme.</p>
+      </div>
+      <div class="bundle-grid">
+        <article class="bundle rise is-xmas">
+          <div class="bundle-ph">
+            <span class="badge">Christmas Special</span>
+            <img class="solo" src="assets/box-natale.jpg?v=2" alt="Christmas Box Giovanni Guarino Farm: cofanetto natalizio con cioccolatini e frutta secca ricoperta" loading="lazy" decoding="async">
+          </div>
+          <div class="bundle-bd">
+            <h3>Christmas <em>Box</em></h3>
+            <span class="bundle-k">Cosa comprende</span>
+            <ul>
+              <li>Cioccolatini assortiti</li>
+              <li>Frutta secca ricoperta di cioccolato</li>
+              <li>Cofanetto natalizio firmato Giovanni Guarino Farm</li>
+            </ul>
+            <div class="bundle-price"><span>Prezzo</span><b data-price="christmasBox" data-ask="Prezzo su richiesta" class="ask">Prezzo su richiesta</b></div>
+            <a class="btn-wa order-btn" data-prod="Christmas Box" href="contatti.html"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.17-3.48-8.41z"/></svg>Ordina su WhatsApp</a>
+          </div>
+        </article>
+        <article class="bundle rise">
+          <div class="bundle-ph">
+            <span class="badge">Su misura</span>
+            <div class="compose" aria-hidden="true">
+              <span><img src="assets/crema.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="assets/miele-millefiori.jpg" alt="" loading="lazy" decoding="async"></span>
+              <span><img src="assets/annurca-77-w.jpg" alt="" loading="lazy" decoding="async"></span><span class="plus"><i></i>Scegli tu</span>
+            </div>
+          </div>
+          <div class="bundle-bd">
+            <h3>Box <em>componibile</em></h3>
+            <span class="bundle-k">Cosa comprende</span>
+            <ul>
+              <li>I prodotti che scegli tu dalla nostra dispensa</li>
+              <li>Crema di nocciole, confetture di Annurca, mieli, liquore e vini</li>
+              <li>La prepariamo noi, pronta da regalare o da tenere</li>
+            </ul>
+            <div class="bundle-price"><span>Prezzo</span><b data-price="boxComponibile" data-ask="In base alla scelta" class="ask">In base alla scelta</b></div>
+            <a class="btn-wa order-btn" data-prod="Box componibile" href="contatti.html"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.17-3.48-8.41z"/></svg>Componi su WhatsApp</a>
+          </div>
+        </article>
+        <article class="bundle rise">
+          <div class="bundle-ph">
+            <span class="badge">Tutta la dispensa</span>
+            <div class="lineup" aria-hidden="true">
+              <div class="row r0"><span><img src="assets/vino-rosso.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="assets/liquore.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="assets/vino-bianco.jpg" alt="" loading="lazy" decoding="async"></span></div>
+              <div class="row r1"><span><img src="assets/miele-castagno.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="assets/miele-acacia.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="assets/miele-millefiori.jpg" alt="" loading="lazy" decoding="async"></span></div>
+              <div class="row r2"><span><img src="assets/annurca-cannella-w.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="assets/crema.jpg" alt="" loading="lazy" decoding="async"></span><span><img src="assets/annurca-77-w.jpg" alt="" loading="lazy" decoding="async"></span></div>
+            </div>
+          </div>
+          <div class="bundle-bd">
+            <h3>Degustazione <em>completa</em></h3>
+            <span class="bundle-k">Cosa comprende</span>
+            <ul>
+              <li>Crema di nocciole e liquore alla nocciola</li>
+              <li>Confetture di mela Annurca: 77% e Annurca e cannella</li>
+              <li>Mieli di acacia, castagno e millefiori</li>
+              <li>Vino bianco e vino rosso</li>
+            </ul>
+            <div class="bundle-price"><span>Prezzo</span><b data-price="degustazione" data-ask="Prezzo su richiesta" class="ask">Prezzo su richiesta</b></div>
+            <a class="btn-wa order-btn" data-prod="Degustazione completa" href="contatti.html"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.41-.08-.13-.27-.2-.57-.35m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.69 1.45c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.17-3.48-8.41z"/></svg>Ordina su WhatsApp</a>
+          </div>
+        </article>
+      </div>
+      <div class="bundles-more rise"><a class="link-more" href="prodotti.html">Tutti i prodotti</a></div>
+    </div>
+  </section>
+<!--/@BUNDLE-->
+
+<!--@PERCHE-->
+  <section class="perche" id="perche" aria-label="Perché sceglierci">
+    <div class="perche-bg" aria-hidden="true"><img src="assets/pagine/terra-ampia.jpg" alt="" loading="lazy" decoding="async"></div>
+    <div class="wrap">
+      <div class="perche-head rise">
+        <h2>Perché <em>sceglierci</em>.</h2>
+        <p>Un'impresa agricola, una terra in Campania e un'idea semplice: portare in tavola quello che coltiviamo, con il nostro nome sopra.</p>
+      </div>
+      <div class="perche-grid">
+        <article class="pq rise">
+          <span class="pq-n">01</span>
+          <span class="pq-k">Il nostro perché</span>
+          <h3>Il sapore vero <em>della nostra terra</em></h3>
+          <p>Crediamo che il cibo buono abbia un nome e un volto. Per questo ogni vasetto porta la firma di chi lo coltiva, e ne risponde di persona.</p>
+        </article>
+        <article class="pq rise">
+          <span class="pq-n">02</span>
+          <span class="pq-k">Da quanto tempo</span>
+          <h3 data-anno>Dal <em>1985</em></h3>
+          <p data-anni>Da oltre quarant’anni lavoriamo i noccioleti e i melai di Annurca della nostra terra, raccolto dopo raccolto.</p>
+        </article>
+        <article class="pq rise">
+          <span class="pq-n">03</span>
+          <span class="pq-k">Cosa facciamo</span>
+          <h3>Dalla pianta <em>al vasetto</em></h3>
+          <p>Coltiviamo noccioli e mele Annurca e li trasformiamo in crema di nocciole, confetture e liquore. Mieli e vini completano la nostra dispensa.</p>
+        </article>
+      </div>
+      <div class="perche-foto rise">
+        <img src="assets/pagine/giovanni.jpg" alt="Giovanni Guarino al bancone di pietra nel noccioleto, al tramonto" loading="lazy" decoding="async">
+        <blockquote><p>«Si raccoglie quando è pronto. Non un giorno prima.»</p><cite>Giovanni Guarino</cite></blockquote>
+      </div>
+    </div>
+  </section>
+<!--/@PERCHE-->
+
+<!--@CATALOGO-->
+  <section class="section catalogo" id="catalogo" aria-label="Catalogo">
+    <div class="wrap">
+      <div class="catalogo-head rise">
+        <h2><em>Catalogo</em></h2>
+      </div>
+      <div class="tags rise" role="group" aria-label="Filtra per categoria">
+        <button type="button" class="tag-btn" data-filter="confetture" aria-pressed="true">Confetture<span class="ct">2</span></button>
+        <button type="button" class="tag-btn" data-filter="creme" aria-pressed="false">Creme<span class="ct">1</span></button>
+        <button type="button" class="tag-btn" data-filter="liquori" aria-pressed="false">Liquori<span class="ct">1</span></button>
+        <button type="button" class="tag-btn" data-filter="miele" aria-pressed="false">Miele<span class="ct">3</span></button>
+        <button type="button" class="tag-btn" data-filter="vini" aria-pressed="false">Vini<span class="ct">2</span></button>
+      </div>
+      <div class="catalogo-grid" id="catalogo-grid">
+        <article class="card cat-card" data-cat="confetture">
+          <div class="ph"><img src="assets/annurca-77-w.jpg" alt="Confettura di mela Annurca Giovanni Guarino Farm" loading="lazy" decoding="async"></div>
+          <div class="bd"><span class="orig">Annurca Apple Preserve · 77%</span><h4>Confettura di mela Annurca</h4>
+            <p>Il 77% di autentiche mele Annurca: fruttata, naturale e delicata.</p>
+            <div class="row"><span class="price">€ 10</span><a class="order order-btn" data-prod="Confettura di mela Annurca 77%" href="contatti.html">Ordina</a></div></div>
+        </article>
+        <article class="card cat-card" data-cat="confetture">
+          <div class="ph"><img src="assets/annurca-cannella-w.jpg" alt="Annurca e cannella Giovanni Guarino Farm" loading="lazy" decoding="async"></div>
+          <div class="bd"><span class="orig">Annurca Apple Preserve · 72%</span><h4>Annurca e cannella</h4>
+            <p>72% di mele Annurca e delicate note di cannella. Ricca e profumata.</p>
+            <div class="row"><span class="price">€ 10</span><a class="order order-btn" data-prod="Confettura di mela Annurca e cannella 72%" href="contatti.html">Ordina</a></div></div>
+        </article>
+        <article class="card cat-card" data-cat="creme" hidden>
+          <div class="ph"><img src="assets/crema.jpg" alt="Crema di nocciole Giovanni Guarino Farm" loading="lazy" decoding="async"></div>
+          <div class="bd"><span class="orig">Superior Nuts Cream</span><h4>Crema di nocciole</h4>
+            <p>45% di nocciole, consistenza vellutata. Sul pane, nei dolci, al cucchiaio.</p>
+            <div class="row"><span class="price">€ 10</span><a class="order order-btn" data-prod="Crema di nocciole" href="contatti.html">Ordina</a></div></div>
+        </article>
+        <article class="card cat-card" data-cat="liquori" hidden>
+          <div class="ph"><img src="assets/liquore.jpg" alt="Liquore alla nocciola Giovanni Guarino Farm" loading="lazy" decoding="async"></div>
+          <div class="bd"><span class="orig">Hazelnut Liqueur</span><h4>Liquore alla nocciola</h4>
+            <p>Aroma caldo e avvolgente, morbido e piacevolmente dolce. Il fine pasto perfetto.</p>
+            <div class="row"><span class="price">€ 15</span><a class="order order-btn" data-prod="Liquore alla nocciola" href="contatti.html">Ordina</a></div></div>
+        </article>
+        <article class="card cat-card" data-cat="miele" hidden>
+          <div class="ph"><img src="assets/miele-acacia.jpg" alt="Miele di acacia Giovanni Guarino Farm" loading="lazy" decoding="async"></div>
+          <div class="bd"><span class="orig">Acacia Honey</span><h4>Miele di acacia</h4>
+            <p>Delicato, chiaro e naturalmente dolce, dal sapore floreale gentile.</p>
+            <div class="row"><span class="price">€ 10</span><a class="order order-btn" data-prod="Miele di acacia" href="contatti.html">Ordina</a></div></div>
+        </article>
+        <article class="card cat-card" data-cat="miele" hidden>
+          <div class="ph"><img src="assets/miele-castagno.jpg" alt="Miele di castagno Giovanni Guarino Farm" loading="lazy" decoding="async"></div>
+          <div class="bd"><span class="orig">Chestnut Honey</span><h4>Miele di castagno</h4>
+            <p>Deciso, scuro e aromatico, con il caratteristico retrogusto amarognolo.</p>
+            <div class="row"><span class="price">€ 10</span><a class="order order-btn" data-prod="Miele di castagno" href="contatti.html">Ordina</a></div></div>
+        </article>
+        <article class="card cat-card" data-cat="miele" hidden>
+          <div class="ph"><img src="assets/miele-millefiori.jpg" alt="Miele millefiori Giovanni Guarino Farm" loading="lazy" decoding="async"></div>
+          <div class="bd"><span class="orig">Wildflower Honey</span><h4>Miele millefiori</h4>
+            <p>Dorato e ricco di profumi floreali. La natura in ogni cucchiaio.</p>
+            <div class="row"><span class="price">€ 10</span><a class="order order-btn" data-prod="Miele millefiori" href="contatti.html">Ordina</a></div></div>
+        </article>
+        <article class="card cat-card" data-cat="vini" hidden>
+          <div class="ph"><img src="assets/vino-bianco.jpg" alt="Vino bianco Giovanni Guarino Farm" loading="lazy" decoding="async"></div>
+          <div class="bd"><span class="orig">White Luxury Wine</span><h4>Vino bianco</h4>
+            <p>Elegante e fresco: profumi floreali, note agrumate, finale equilibrato.</p>
+            <div class="row"><span class="price">€ 10</span><a class="order order-btn" data-prod="Vino bianco" href="contatti.html">Ordina</a></div></div>
+        </article>
+        <article class="card cat-card" data-cat="vini" hidden>
+          <div class="ph"><img src="assets/vino-rosso.jpg" alt="Vino rosso Giovanni Guarino Farm" loading="lazy" decoding="async"></div>
+          <div class="bd"><span class="orig">Red Luxury Wine</span><h4>Vino rosso</h4>
+            <p>Potente ed elegante: frutta intensa, note speziate e un finale strutturato.</p>
+            <div class="row"><span class="price">€ 10</span><a class="order order-btn" data-prod="Vino rosso" href="contatti.html">Ordina</a></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+<!--/@CATALOGO-->
+  <section class="section contact" id="contatti">
+    <div class="wrap rise">
+      <img src="assets/logo.png" alt="">
+      <h2>Porta a casa <em>il nostro raccolto</em>.</h2>
+      <p>Scrivici per ordini, regali aziendali o per venire a trovarci in azienda. Ti rispondiamo noi, di persona.</p>
+      <div class="ctas">
+        <a class="btn" data-contact="whatsapp" href="#">WhatsApp</a>
+        <a class="btn ghost" data-contact="email" href="#">Email</a>
+        <a class="btn ghost" data-contact="phone" href="#">Chiama</a>
+      </div>
+      <p class="cc-en" lang="en">English customer care: <a data-contact="whatsapp_en" href="#" target="_blank" rel="noopener">WhatsApp</a> <a data-contact="phone_en" href="#">+39 329 455 5978</a></p>
+    </div>
+  </section>
+</main>
+
+<!--@FOOTER-->
+<footer class="site-footer">
+  <div class="f-in">
+    <div class="f-brand">
+      <a class="brand" href="index.html" aria-label="Giovanni Guarino Farm, home">
+        <img src="assets/logo.png" alt="" loading="lazy" decoding="async">
+        <span>Giovanni Guarino Farm</span>
+      </a>
+      <p>Impresa agricola della Campania. Coltiviamo noccioleti e melai di Annurca e portiamo in dispensa crema di nocciole, mieli, vini e Annurca, firmati da chi li coltiva.</p>
+    </div>
+    <div class="f-cols">
+      <nav class="f-col" aria-label="Pagine">
+        <h4>Pagine</h4>
+        <a href="index.html">Home</a>
+        <a href="prodotti.html">Prodotti</a>
+        <a href="chi-siamo.html">Chi siamo</a>
+        <a href="contatti.html">Contattaci</a>
+      </nav>
+      <div class="f-col">
+        <h4>Contatti</h4>
+        <a data-contact="whatsapp" href="#" target="_blank" rel="noopener">WhatsApp · +39 331 894 8442</a>
+        <a data-contact="email" href="#">giovanniguarinofarm@gmail.com</a>
+        <a data-contact="instagram" href="#" target="_blank" rel="noopener">Instagram</a>
+        <a data-contact="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+      </div>
+      <nav class="f-col" aria-label="Note legali">
+        <h4>Note legali</h4>
+        <a href="privacy-policy.html">Privacy policy</a>
+        <a href="cookie-policy.html">Cookie policy</a>
+        <a href="dati-societari.html">Dati societari</a>
+      </nav>
+    </div>
+    <div class="f-bottom">© <span id="yr"></span> Giovanni Guarino Farm · Impresa agricola</div>
+  </div>
+</footer>
+<!--/@FOOTER-->
+
+<script src="vendor/lenis.min.js"></script>
+<script src="sound.js?v=202612031214"></script>
+<script src="site.js?v=202612031214"></script>
+<script>
+(function(){
+"use strict";
+/* ---- due film: verticale 9:16 su telefono in verticale, orizzontale 16:9 altrove ---- */
+const FILM_Q = new URLSearchParams(location.search).get("film"); // ?film=d o ?film=m per forzare una versione
+const MOBILE = FILM_Q === "m" ? true : FILM_Q === "d" ? false : (matchMedia("(orientation: portrait)").matches && innerWidth < 900);
+const FILMS = {
+  d: { n: 1218, dir: "frames/",   b: [0,128,255,382,509,636,763,962,1218] },
+  m: { n: 1091, dir: "frames-m/", b: [0,128,279,454,581,708,835,962,1091] }
+};
+const FILM = MOBILE ? FILMS.m : FILMS.d;
+const FRAME_COUNT = FILM.n;
+const FRAME_DIR = FILM.dir;
+/* i tempi di testi e capitoli sono in "clip" (0-8): li converto nel progresso del film scelto */
+function segToP(sv){
+  const B = FILM.b, k = B.length - 1;
+  const i = Math.max(0, Math.min(k - 1, Math.floor(sv)));
+  const f = B[i] + (sv - i) * (B[i+1] - B[i]);
+  return f / (FRAME_COUNT - 1);
+}
+const CHAPTERS = [ // inizio (in clip) e nome
+  [0,"Il ramo"],[0.6,"Il frutto"],[1,"La crema"],[2,"Il vasetto"],[3,"Giovanni"],[4,"Il nocciolo"],[5,"I melai"],[6,"Il noccioleto"],[7,"La terra"]
+].map(c => [segToP(c[0]), c[1]]);
+const PARAMS = new URLSearchParams(location.search);
+const JUMP = PARAMS.get("jump");
+const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
+if (JUMP !== null) history.scrollRestoration = "manual";
+
+/* ---- elementi ---- */
+const film = document.getElementById("film");
+const cv = document.getElementById("cv"), ctx = cv.getContext("2d");
+const bg = document.getElementById("bg"), bgx = bg.getContext("2d");
+const hdr = document.getElementById("hdr");
+const fade = document.getElementById("fade"), grain = document.getElementById("grain"), vig = document.getElementById("vig");
+const chn = document.getElementById("chn"), chb = document.getElementById("chb"), chl = document.getElementById("chl"), chap = document.getElementById("chap");
+const shadeA = { l:-1, r:-1, b:-1 };
+let lastChapter = -1;
+const hint = document.getElementById("hint"), HINT_OFF = segToP(7.2); let hintState = null;   // icona "scorri" (solo telefono): sparisce all'ultima scena
+const shades = { l: document.getElementById("shL"), r: document.getElementById("shR"), b: document.getElementById("shB") };
+const beats = [...document.querySelectorAll(".beat")].map(el => ({ el, in:segToP(+el.dataset.in), peak:segToP(+el.dataset.peak), out:segToP(+el.dataset.out), a:-1 }));
+
+/* grana statica generata una volta */
+(function(){
+  const c = document.createElement("canvas"); c.width = c.height = 180;
+  const g = c.getContext("2d"), d = g.createImageData(180,180);
+  for (let i = 0; i < d.data.length; i += 4){ const v = Math.random()*255|0; d.data[i]=d.data[i+1]=d.data[i+2]=v; d.data[i+3]=255; }
+  g.putImageData(d,0,0); grain.style.backgroundImage = "url(" + c.toDataURL() + ")";
+})();
+
+/* ---- caricamento frame ---- */
+const images = new Array(FRAME_COUNT);
+const okImg = new Uint8Array(FRAME_COUNT);
+let loadedCount = 0, allLoaded = false, started = false;
+const FIRST = Math.min(72, FRAME_COUNT);
+const src = i => FRAME_DIR + "f_" + String(i+1).padStart(4,"0") + ".jpg";
+const queue = []; for (let i = 0; i < FRAME_COUNT; i++) queue.push(i);
+let inflight = 0; const MAXF = 10;
+const lbar = document.getElementById("lbar");
+function pump(){
+  while (inflight < MAXF && queue.length){
+    const i = queue.shift(); inflight++;
+    const im = new Image(); im.decoding = "async";
+    im.onload = () => { images[i] = im; okImg[i] = 1; done(); };
+    im.onerror = () => done();
+    im.src = src(i);
+  }
+}
+function done(){
+  inflight--; loadedCount++;
+  if (!started){
+    lbar.style.width = Math.min(100, loadedCount / FIRST * 100) + "%";
+    if (loadedCount >= FIRST && JUMP === null) start();
+  }
+  if (loadedCount >= FRAME_COUNT){ allLoaded = true; if (JUMP !== null && !started) start(); }
+  pump();
+}
+pump();
+
+/* ---- finestra scorrevole di ImageBitmap ---- */
+const bitmaps = new Map(), decoding = new Set();
+const AHEAD = 48, KEEP = 60; let bmpCenter = -999, shown = -1;
+function ensureBitmaps(c){
+  if (Math.abs(c - bmpCenter) < 3) return;
+  bmpCenter = c;
+  const lo = Math.max(0, c - 24), hi = Math.min(FRAME_COUNT - 1, c + AHEAD);
+  for (let i = lo; i <= hi; i++){
+    if (bitmaps.has(i) || decoding.has(i) || !okImg[i]) continue;
+    decoding.add(i);
+    createImageBitmap(images[i]).then(b => {
+      decoding.delete(i);
+      if (Math.abs(i - bmpCenter) > KEEP){ b.close(); return; }
+      bitmaps.set(i, b);
+      if (i === shown) draw(i, true);
+    }).catch(() => decoding.delete(i));
+  }
+  for (const k of [...bitmaps.keys()]) if (k < c - KEEP || k > c + KEEP){ bitmaps.get(k).close(); bitmaps.delete(k); }
+}
+function nearest(i){
+  if (bitmaps.has(i)) return bitmaps.get(i);
+  if (okImg[i]) return images[i];
+  for (let d = 1; d < FRAME_COUNT; d++){
+    const a = i - d, b = i + d;
+    if (a >= 0 && (bitmaps.has(a) || okImg[a])) return bitmaps.get(a) || images[a];
+    if (b < FRAME_COUNT && (bitmaps.has(b) || okImg[b])) return bitmaps.get(b) || images[b];
+  }
+  return null;
+}
+
+/* ---- disegno: copri finché il taglio è modesto, poi lascia respirare con sfondo sfocato ---- */
+const MAX_CROP = 0.22;
+let letterbox = false, lastSrc = null;
+function size(){
+  const w = innerWidth, h = innerHeight;
+  cv.width = w; cv.height = h;     // DPR 1: i frame sono 1280px, nessun upscale inutile
+  shown = -1;
+}
+function draw(i, force){
+  const s = nearest(i); if (!s) return;
+  if (!force && i === shown && s === lastSrc) return;
+  shown = i; lastSrc = s;
+  const sw = s.width, sh = s.height, cw = cv.width, ch = cv.height;
+  const sCover = Math.max(cw/sw, ch/sh), sCont = Math.min(cw/sw, ch/sh);
+  const crop = 1 - Math.min(cw/(sw*sCover), ch/(sh*sCover));
+  let sc = sCover, lb = false;
+  if (crop > MAX_CROP){ sc = Math.min(sCover, sCont * 1.75); lb = sc < sCover; }
+  if (lb !== letterbox){ letterbox = lb; bg.classList.toggle("on", lb); }
+  const w = sw*sc, h = sh*sc;
+  if (lb){ bgx.drawImage(s, 0, 0, bg.width, bg.height); ctx.clearRect(0,0,cw,ch); }
+  const x0 = (cw-w)/2, y0 = (ch-h)/2;
+  ctx.drawImage(s, x0, y0, w, h);
+  if (lb){ // sfuma i bordi del fotogramma dentro lo sfondo sfocato
+    const f = Math.min(70, h * 0.18);
+    ctx.globalCompositeOperation = "destination-out";
+    let g = ctx.createLinearGradient(0, y0, 0, y0 + f); g.addColorStop(0,"rgba(0,0,0,1)"); g.addColorStop(1,"rgba(0,0,0,0)");
+    ctx.fillStyle = g; ctx.fillRect(0, y0 - 1, cw, f + 1);
+    g = ctx.createLinearGradient(0, y0 + h - f, 0, y0 + h); g.addColorStop(0,"rgba(0,0,0,0)"); g.addColorStop(1,"rgba(0,0,0,1)");
+    ctx.fillStyle = g; ctx.fillRect(0, y0 + h - f, cw, f + 1);
+    ctx.globalCompositeOperation = "source-over";
+  }
+}
+
+/* ---- progresso, beat, capitoli, header ---- */
+function progress(){
+  const r = film.getBoundingClientRect();
+  return Math.max(0, Math.min(1, -r.top / (r.height - innerHeight)));
+}
+function beatAlpha(b, p){
+  if (p < b.in || p > b.out) return 0;
+  if (p < b.peak) return (p - b.in) / Math.max(1e-4, b.peak - b.in);
+  if (b.out > 1.5) return 1;
+  const hold = b.peak + (b.out - b.peak) * 0.45;   // resta pieno un po', poi sfuma
+  if (p < hold) return 1;
+  return 1 - (p - hold) / Math.max(1e-4, b.out - hold);
+}
+function beatBases(){
+  for (const b of beats){
+    const c = b.el.classList;
+    const wide = innerWidth > 600;
+    b.base = c.contains("hero") ? (wide ? "translateX(-50%) " : "") : ((c.contains("b-left") || c.contains("b-right")) && wide ? "translateY(-50%) " : "");
+    // gradiente dietro al testo: di lato su desktop, sotto su telefono (e per titolo e testi in basso)
+    b.side = (!wide || c.contains("hero") || c.contains("b-low")) ? "b" : (c.contains("b-right") ? "r" : "l");
+    b.a = -1;
+  }
+}
+beatBases(); addEventListener("resize", beatBases);
+function updateOverlay(p){
+  for (const b of beats){
+    let a = beatAlpha(b, p); a = a*a*(3-2*a);
+    if (Math.abs(a - b.a) < 0.004) continue;
+    b.a = a;
+    b.el.style.opacity = a.toFixed(3);
+    const y = (1 - a) * 18 * (p > b.peak ? -1 : 1);
+    b.el.style.transform = b.base + "translateY(" + y.toFixed(1) + "px)";
+    b.el.classList.toggle("live", a > 0.5);
+  }
+  const sh = { l:0, r:0, b:0 };
+  for (const b of beats) if (b.a > sh[b.side]) sh[b.side] = b.a;
+  for (const k in sh){ const v = Math.round(sh[k] * 200) / 200; if (v !== shadeA[k]){ shadeA[k] = v; shades[k].style.opacity = v; } }
+  const f = Math.max(0, Math.min(1, (p - 0.93) / 0.07));
+  fade.style.opacity = f.toFixed(3);
+  grain.style.opacity = (0.07 * (1 - f)).toFixed(3);
+  vig.style.opacity = (1 - f).toFixed(3);
+  const hintOff = p >= HINT_OFF; if (hintOff !== hintState){ hintState = hintOff; hint.classList.toggle("off", hintOff); }
+  let ci = 0; for (let i = 0; i < CHAPTERS.length; i++) if (p >= CHAPTERS[i][0]) ci = i;
+  if (ci !== lastChapter) lastChapter = ci;   // nessun soffio al cambio scena: scorrendo non si sente fruscio
+  const c0 = CHAPTERS[ci][0], c1 = ci + 1 < CHAPTERS.length ? CHAPTERS[ci+1][0] : 1;
+  chn.textContent = String(ci + 1).padStart(2,"0");
+  chl.textContent = CHAPTERS[ci][1];
+  chb.style.width = (Math.min(1, (p - c0) / (c1 - c0)) * 100).toFixed(1) + "%";
+  chap.style.opacity = p < 0.04 || p > 0.97 ? 0 : 1;
+}
+const probe = document.createElement("canvas"); probe.width = 16; probe.height = 4;
+const px = probe.getContext("2d", { willReadFrequently:true });
+let lastProbe = 0;
+function updateHeader(now){
+  const pastFilm = film.getBoundingClientRect().bottom < 80;
+  hdr.classList.toggle("solid", pastFilm);
+  if (pastFilm){ hdr.classList.remove("on-light"); return; }
+  if (now - lastProbe < 180 || !lastSrc) return;
+  lastProbe = now;
+  px.drawImage(lastSrc, 0, 0, lastSrc.width, lastSrc.height * 0.12, 0, 0, 16, 4);
+  const d = px.getImageData(0,0,16,4).data; let L = 0;
+  for (let i = 0; i < d.length; i += 4) L += 0.2126*d[i] + 0.7152*d[i+1] + 0.0722*d[i+2];
+  hdr.classList.toggle("on-light", L / (d.length/4) > 150);
+}
+
+/* ---- pulviscolo dorato sull'apertura ---- */
+const motes = document.getElementById("motes"), mx = motes.getContext("2d");
+let M = [], sprite = null, motesOn = !RM;
+function initMotes(){
+  motes.width = innerWidth; motes.height = innerHeight;
+  sprite = document.createElement("canvas"); sprite.width = sprite.height = 32;
+  const g = sprite.getContext("2d"), gr = g.createRadialGradient(16,16,0,16,16,16);
+  gr.addColorStop(0,"rgba(255,228,160,1)"); gr.addColorStop(.4,"rgba(255,210,120,.35)"); gr.addColorStop(1,"rgba(255,200,100,0)");
+  g.fillStyle = gr; g.fillRect(0,0,32,32);
+  M = Array.from({ length: innerWidth < 600 ? 26 : 46 }, () => ({
+    x: Math.random()*innerWidth, y: Math.random()*innerHeight, z: .3 + Math.random()*.9,
+    vx: (Math.random()-.5)*.15, vy: -.08 - Math.random()*.22, t: Math.random()*6.28
+  }));
+}
+function drawMotes(p){
+  const a = Math.max(0, 1 - p / 0.07);
+  if (a <= 0){ if (motesOn){ mx.clearRect(0,0,motes.width,motes.height); motesOn = false; } return; }
+  motesOn = true;
+  mx.clearRect(0,0,motes.width,motes.height);
+  for (const m of M){
+    m.x += m.vx * m.z; m.y += m.vy * m.z; m.t += .02;
+    if (m.y < -20){ m.y = motes.height + 20; m.x = Math.random()*motes.width; }
+    const s = 3 + m.z * 9;
+    mx.globalAlpha = a * (.35 + .35*Math.sin(m.t)) * m.z;
+    mx.drawImage(sprite, m.x - s/2, m.y - s/2, s, s);
+  }
+  mx.globalAlpha = 1;
+}
+
+/* ---- loop ---- */
+let current = 0, lenis = null;
+function tick(now){
+  const p = progress();
+  const target = p * (FRAME_COUNT - 1);
+  current = RM ? target : current + (target - current) * 0.14;
+  if (Math.abs(target - current) < 0.01) current = target;
+  const idx = Math.round(current);
+  ensureBitmaps(idx);
+  draw(idx);
+  updateOverlay(current / (FRAME_COUNT - 1));
+  updateHeader(now);
+  if (!RM) drawMotes(p);
+  if (window.GGSound) window.GGSound.film(p, target - current, idx, MOBILE ? "m" : "d");
+  requestAnimationFrame(tick);
+}
+
+function start(){
+  if (started) return; started = true;
+  size(); initMotes();
+  addEventListener("resize", () => { size(); initMotes(); draw(Math.round(current), true); });
+  document.getElementById("loader").classList.add("done");
+  document.documentElement.classList.add("ready");
+  if (JUMP !== null){
+    scrollTo(0, +JUMP || 0);
+    current = progress() * (FRAME_COUNT - 1);
+    ensureBitmaps(Math.round(current));
+    const want = Math.round(current);
+    const wait = () => {
+      if (bitmaps.has(want) || !okImg[want]){ draw(want, true); updateOverlay(current/(FRAME_COUNT-1));
+        document.querySelectorAll(".rise").forEach(s => { const r = s.getBoundingClientRect(); if (r.top < innerHeight) s.classList.add("in"); });
+        requestAnimationFrame(() => requestAnimationFrame(() => { window.__ready = true; })); }
+      else setTimeout(wait, 30);
+    };
+    wait();
+  } else {
+    if (!RM && window.Lenis){
+      lenis = new Lenis({ lerp: 0.09, smoothWheel: true }); window.lenis = lenis;
+      const raf = t => { lenis.raf(t); requestAnimationFrame(raf); }; requestAnimationFrame(raf);
+      document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener("click", e => {
+        const h = a.getAttribute("href"); if (h.length < 2) return;
+        const t = document.querySelector(h); if (!t) return;
+        e.preventDefault(); lenis.scrollTo(t, { offset: h === "#top" ? 0 : -10, duration: 2.2 });
+      }));
+    }
+    ensureBitmaps(0); draw(0, true);
+    window.__ready = true;
+  }
+  requestAnimationFrame(tick);
+}
+
+/* ---- arrivo delle sezioni ---- */
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target); } }),
+  { rootMargin: "0px 0px -12% 0px", threshold: .12 });
+document.querySelectorAll(".rise").forEach(s => io.observe(s));
+
+/* misuratore scatti: ?jank in console */
+if (PARAMS.has("jank")){ let l = performance.now(), mxd = 0; (function m(t){ mxd = Math.max(mxd, t - l); l = t; requestAnimationFrame(m); })(l);
+  setInterval(() => { console.log("rAF max ms", mxd.toFixed(1)); mxd = 0; }, 2000); }
+})();
+</script>
+</body>
+</html>
